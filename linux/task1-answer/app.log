@@ -1,0 +1,11 @@
+2025-09-23 01:00:12 INFO  Server started on port 8080
+2025-09-23 01:01:45 DEBUG Initializing configuration files
+2025-09-23 01:02:18 INFO  User zahid logged in from 192.168.1.12
+2025-09-23 01:03:05 ERROR Database connection failed: timeout reached
+2025-09-23 01:03:47 DEBUG Session token generated for user zahid
+2025-09-23 01:04:22 INFO  File upload started: report.pdf
+2025-09-23 01:05:00 ERROR File upload failed: insufficient storage
+2025-09-23 01:05:55 DEBUG Retrying connection to cache server
+2025-09-23 01:06:30 INFO  Scheduled backup completed successfully
+2025-09-23 01:07:14 ERROR Service unavailable: authentication service down
+2025-09-23 01:08:42 INFO  User zahid logged out
